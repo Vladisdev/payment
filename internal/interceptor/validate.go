@@ -16,7 +16,7 @@ func GRPCValidateInterceptor() grpc.UnaryServerInterceptor {
 		req any,
 		info *grpc.UnaryServerInfo,
 		handler grpc.UnaryHandler,
-	) (resp any, err error) {
+	) (any, error) {
 		msg, ok := req.(proto.Message)
 		if !ok {
 			return nil, status.Error(codes.Internal, "request is not protobuf message")
