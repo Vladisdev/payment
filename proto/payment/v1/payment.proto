@@ -17,7 +17,7 @@ message PayOrderRequest {
 }
 
 message PayOrderResponse {
-  string transaction_uuid = 1 [(buf.validate.field).string.uuid = true];
+  string transaction_uuid = 1;
 }
 
 enum PaymentMethod {
