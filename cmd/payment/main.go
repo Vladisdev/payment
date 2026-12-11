@@ -8,7 +8,7 @@ import (
 	"os"
 	"os/signal"
 	"syscall"
-	"uuid"
+	"github.com/google/uuid"
 
 	"github.com/Vladisdev/payment/internal/interceptor"
 	paymentv1 "github.com/Vladisdev/payment/pkg/proto/payment/v1"
